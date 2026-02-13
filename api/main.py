@@ -27,7 +27,6 @@ def predict_sentiment(input: ReviewInput):
     prediction = model.classes_[proba.argmax()]
     confidence = proba.max()
 
-    # Neutral threshold
     if confidence < 0.75:
         prediction = "neutral"
 
