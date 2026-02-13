@@ -1,0 +1,7 @@
+product_name,product_id,review_text,review_rating,review_date,reviewer_verified
+Packard 255 G2,31,"15.6"", AMD E2-3800 1.3GHz, 4GB, 500GB, Windows 8.1",0,2026-02-13,False
+Aspire E1-510,32,"15.6"", Pentium N3520 2.16GHz, 4GB, 500GB, Linux",0,2026-02-13,False
+ThinkPad T540p,33,"15.6"", Core i5-4200M, 4GB, 500GB, Win7 Pro 64bit",0,2026-02-13,False
+ProBook,34,"14"", Core i5 2.6GHz, 4GB, 500GB, Win7 Pro 64bit",0,2026-02-13,False
+ThinkPad X240,35,"12.5"", Core i5-4300U, 8GB, 240GB SSD, Win7 Pro 64bit",0,2026-02-13,False
+Aspire E1-572G,36,"15.6"", Core i5-4200U, 8GB, 1TB, Radeon R7 M265, Windows 8.1",0,2026-02-13,False
